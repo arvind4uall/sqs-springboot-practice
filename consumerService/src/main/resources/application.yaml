@@ -1,0 +1,14 @@
+server:
+  port: 8081   # different port so both services run on the same machine
+
+spring:
+  cloud:
+    aws:
+      region:
+        static: ap-south-1
+      # Again — no credentials hardcoded, uses ~/.aws/credentials automatically
+
+app:
+  queues:
+    main: order-queue
+    dlq: order-queue-dlq
